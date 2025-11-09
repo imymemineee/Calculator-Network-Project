@@ -16,16 +16,7 @@ Java Socket API를 활용한 네트워크 기반 계산기 애플리케이션
 - 설정 파일 기반 서버 정보 관리
 
 ## 🏗️ 시스템 구조
-```
-[Client]                    [Server]
-   ↓                           ↓
-CalculatorClient         CalculatorServer
-ConfigReader      ←→     ThreadPool (10)
-                            ↓
-                       ClientHandler
-                            ↓
-                        Calculator
-```
+<img width="904" height="778" alt="Image" src="https://github.com/user-attachments/assets/d58d85d7-47d9-4dd3-8e73-873cf9cc1e54" />
 
 ## 📡 프로토콜
 **요청**: `COMMAND operand1 operand2`  
